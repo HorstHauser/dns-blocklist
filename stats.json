@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-11-30T14:47:25+01:00",
-  "timestamp_utc": "2026-11-30T13:47:25+00:00",
-  "runtime_seconds": 8.089,
+  "timestamp": "2026-12-01T22:13:12+01:00",
+  "timestamp_utc": "2026-12-01T21:13:12+00:00",
+  "runtime_seconds": 7.433,
   "collapse_subdomains": true,
   "sources": {
     "oisd": {
@@ -10,9 +10,9 @@
       "url": "https://big.oisd.nl",
       "kind": "adblock",
       "http_status": 200,
-      "raw_bytes": 4953460,
-      "raw_lines": 219945,
-      "valid_domains": 219933,
+      "raw_bytes": 4779248,
+      "raw_lines": 212191,
+      "valid_domains": 212179,
       "internal_duplicates": 0
     },
     "hagezi": {
@@ -21,9 +21,9 @@
       "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.txt",
       "kind": "adblock",
       "http_status": 200,
-      "raw_bytes": 5222322,
-      "raw_lines": 224435,
-      "valid_domains": 224421,
+      "raw_bytes": 5237515,
+      "raw_lines": 225135,
+      "valid_domains": 225121,
       "internal_duplicates": 0
     },
     "stevenblack": {
@@ -32,30 +32,30 @@
       "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
       "kind": "hosts",
       "http_status": 200,
-      "raw_bytes": 2497841,
-      "raw_lines": 88510,
-      "valid_domains": 81681,
+      "raw_bytes": 2460385,
+      "raw_lines": 87446,
+      "valid_domains": 80614,
       "internal_duplicates": 0
     }
   },
-  "union_mentions": 526035,
-  "unique_after_dedupe": 420446,
-  "duplicates": 105589,
+  "union_mentions": 517914,
+  "unique_after_dedupe": 416080,
+  "duplicates": 101834,
   "overlap": {
-    "oisd_and_hagezi": 80002,
-    "oisd_and_stevenblack": 22448,
-    "hagezi_and_stevenblack": 12236,
-    "all_three": 9097,
-    "only_oisd": 126580,
-    "only_hagezi": 141280,
-    "only_stevenblack": 56094,
-    "domains_in_several_sources": 96492
+    "oisd_and_hagezi": 78748,
+    "oisd_and_stevenblack": 18806,
+    "hagezi_and_stevenblack": 12638,
+    "all_three": 8358,
+    "only_oisd": 122983,
+    "only_hagezi": 142093,
+    "only_stevenblack": 57528,
+    "domains_in_several_sources": 93476
   },
   "allowlist_file": "allowlist.txt",
   "allowlist_entries": 0,
   "allowlist_removed": 0,
-  "collapsed_subdomains": 59733,
-  "total": 360713,
+  "collapsed_subdomains": 58845,
+  "total": 357235,
   "output_file": "blocklist.txt",
-  "output_bytes": 7104866
+  "output_bytes": 7034708
 }
