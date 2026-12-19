@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-18T10:41:21+01:00",
-  "timestamp_utc": "2026-12-18T09:41:21+00:00",
-  "runtime_seconds": 6.442,
+  "timestamp": "2026-12-19T10:17:49+01:00",
+  "timestamp_utc": "2026-12-19T09:17:49+00:00",
+  "runtime_seconds": 10.547,
   "collapse_subdomains": true,
   "sources": {
     "oisd": {
@@ -10,9 +10,9 @@
       "url": "https://big.oisd.nl",
       "kind": "adblock",
       "http_status": 200,
-      "raw_bytes": 4922840,
-      "raw_lines": 218542,
-      "valid_domains": 218530,
+      "raw_bytes": 4924765,
+      "raw_lines": 218602,
+      "valid_domains": 218590,
       "internal_duplicates": 0
     },
     "hagezi": {
@@ -21,9 +21,9 @@
       "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.txt",
       "kind": "adblock",
       "http_status": 200,
-      "raw_bytes": 5473353,
-      "raw_lines": 236510,
-      "valid_domains": 236496,
+      "raw_bytes": 5457933,
+      "raw_lines": 235898,
+      "valid_domains": 235884,
       "internal_duplicates": 0
     },
     "stevenblack": {
@@ -38,24 +38,24 @@
       "internal_duplicates": 0
     }
   },
-  "union_mentions": 546998,
-  "unique_after_dedupe": 421110,
-  "duplicates": 125888,
+  "union_mentions": 546446,
+  "unique_after_dedupe": 420868,
+  "duplicates": 125578,
   "overlap": {
-    "oisd_and_hagezi": 98833,
-    "oisd_and_stevenblack": 23023,
-    "hagezi_and_stevenblack": 12997,
-    "all_three": 8965,
-    "only_oisd": 105639,
-    "only_hagezi": 133631,
-    "only_stevenblack": 64917,
-    "domains_in_several_sources": 116923
+    "oisd_and_hagezi": 98796,
+    "oisd_and_stevenblack": 23002,
+    "hagezi_and_stevenblack": 12584,
+    "all_three": 8804,
+    "only_oisd": 105596,
+    "only_hagezi": 133308,
+    "only_stevenblack": 65190,
+    "domains_in_several_sources": 116774
   },
   "allowlist_file": "allowlist.txt",
   "allowlist_entries": 0,
   "allowlist_removed": 0,
-  "collapsed_subdomains": 59780,
-  "total": 361330,
+  "collapsed_subdomains": 59744,
+  "total": 361124,
   "output_file": "blocklist.txt",
-  "output_bytes": 7143723
+  "output_bytes": 7138177
 }
