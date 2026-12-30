@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-29T12:05:55+01:00",
-  "timestamp_utc": "2026-12-29T11:05:55+00:00",
-  "runtime_seconds": 7.789,
+  "timestamp": "2026-12-30T11:50:08+01:00",
+  "timestamp_utc": "2026-12-30T10:50:08+00:00",
+  "runtime_seconds": 9.734,
   "collapse_subdomains": true,
   "sources": {
     "oisd": {
@@ -10,9 +10,9 @@
       "url": "https://big.oisd.nl",
       "kind": "adblock",
       "http_status": 200,
-      "raw_bytes": 4946235,
-      "raw_lines": 219806,
-      "valid_domains": 219794,
+      "raw_bytes": 4961981,
+      "raw_lines": 220401,
+      "valid_domains": 220389,
       "internal_duplicates": 0
     },
     "hagezi": {
@@ -21,9 +21,9 @@
       "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.txt",
       "kind": "adblock",
       "http_status": 200,
-      "raw_bytes": 5594689,
-      "raw_lines": 241844,
-      "valid_domains": 241830,
+      "raw_bytes": 5602269,
+      "raw_lines": 242159,
+      "valid_domains": 242145,
       "internal_duplicates": 0
     },
     "stevenblack": {
@@ -38,24 +38,24 @@
       "internal_duplicates": 0
     }
   },
-  "union_mentions": 547145,
-  "unique_after_dedupe": 420089,
-  "duplicates": 127056,
+  "union_mentions": 548055,
+  "unique_after_dedupe": 421048,
+  "duplicates": 127007,
   "overlap": {
-    "oisd_and_hagezi": 100559,
-    "oisd_and_stevenblack": 23222,
-    "hagezi_and_stevenblack": 13895,
-    "all_three": 10620,
-    "only_oisd": 106633,
-    "only_hagezi": 137996,
-    "only_stevenblack": 59024,
-    "domains_in_several_sources": 116436
+    "oisd_and_hagezi": 100585,
+    "oisd_and_stevenblack": 23212,
+    "hagezi_and_stevenblack": 13695,
+    "all_three": 10485,
+    "only_oisd": 107077,
+    "only_hagezi": 138350,
+    "only_stevenblack": 59099,
+    "domains_in_several_sources": 116522
   },
   "allowlist_file": "allowlist.txt",
   "allowlist_entries": 0,
   "allowlist_removed": 0,
   "collapsed_subdomains": 55812,
-  "total": 364277,
+  "total": 365236,
   "output_file": "blocklist.txt",
-  "output_bytes": 7190575
+  "output_bytes": 7212111
 }
